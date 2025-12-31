@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects - Flaminerva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar" id="main-header">
+        <div class="logo">Flaminerva 🏳️‍🌈</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a> <a href="hobby.html">Yapping</a>
+        </nav>
+    </header>
+
+    <main class="container">
+    <a href="projects.html" class="back-link">&larr; Back to Projects</a>
+
+    <article>
+        <header>
+            <h1>Neuron Action Potential Simulator</h1>
+            <p class="subtitle">A computational model simulating biophysical neuron dynamics.</p>
+        </header>
+
+        <section>
+            <h3>Project Overview</h3>
+            <p>
+                This project simulates how neurons fire when stimulated. The core idea is to track the <strong>membrane potential</strong> and how it changes when sodium (Na) and potassium (K) ions move across the membrane.
+            </p>
+            <p>
+                It models different biological states including:
+            </p>
+            <ul>
+                <li>Resting state</li>
+                <li>Depolarizing (Firing)</li>
+                <li>Repolarizing</li>
+                <li>Refractory period</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Biophysical Mechanism</h3>
+            <p>
+                If the injected current depolarizes the membrane beyond the threshold, an action potential is generated. The firing rate increases as the depolarizing current increases.
+            </p>
+            
+            <div class="image-container-1">
+                <img src="graph.png" alt="Action Potential Curve" width="450">
+                <p><em>Fig 1. The phases of an action potential: Rising, Overshoot, and Falling phase.</em></p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Implementation & Algorithms</h3>
+            <p>
+                The simulation is built using <code>Python</code>, <code>NumPy</code>, and <code>Matplotlib</code>.
+            </p>
+            <p>
+                To calculate the voltage based on ion permeability, I implemented the following biophysical equations:
+            </p>
+            <blockquote>
+                The model utilizes the <strong><a href='https://en.wikipedia.org/wiki/Nernst_equation'>Nernst equation</a></strong> and the <strong><a href='https://en.wikipedia.org/wiki/Goldman_equation'>Goldman equation</a></strong> to determine the equilibrium potential.
+            </blockquote>
+            <p>
+                Future improvements will involve implementing full <strong><a href='https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model'>Hodgkin-Huxley ODEs</a></strong> for higher accuracy.
+            </p>
+        </section>
+
+        <section class="download-section">
+            <h3>Resources & Code</h3>
+            <p>You can view the full report or inspect the source code.</p>
+
+            <a href="explain.html" class="download-btn">
+                📄 About PDF Report
+            </a>
+
+            <a href="https://github.com/flaminerva/Simple-Neuron-Action-Potential-Stimulator" class="github-btn" target="_blank">
+                💻 View on GitHub
+            </a>
+        </section>
+
+    </article>
+</main>
+
+
+    <footer>
+        <p>&copy; 2025 Flaminerva: Any ideas? <a href='contact.html'> Let me know! ☕️</a></p>
+    </footer>
+
+</body>
+</html>
